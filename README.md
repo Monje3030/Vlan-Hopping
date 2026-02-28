@@ -55,7 +55,9 @@ Para neutralizar ataques de Switch Spoofing y VLAN Hopping, se deben aplicar las
 ## 6. Capturas de Referencia
 1. **Kali# nano hop.py** (Vista del código fuente).
 <img width="906" height="593" alt="image" src="https://github.com/user-attachments/assets/008459ba-ce4f-4bdc-924b-2d94d64bf2a9" />
+
 2. **Kali# sudo python3 hop.py** (Ejecución y monitoreo de tramas DTP).
    <img width="624" height="131" alt="2" src="https://github.com/user-attachments/assets/26dc7030-634b-4f71-ad28-80601b5f0533" />
+   
 2. **S1# show interfaces trunk** (Verificación del enlace troncal negociado por Yersinia post attack).
-   <img width="624" height="131" alt="2" src="https://github.com/user-attachments/assets/c5559040-a9d6-4b3b-ac5e-e9ce32fa4a8a" />
+<img width="777" height="367" alt="1" src="https://github.com/user-attachments/assets/34d58929-bcfb-4ea8-8151-97cf0cf21591" />
